@@ -7,7 +7,7 @@
 | GitHub | gh signed in as chasse39, 4 repos attached | Connected | Not tested (no writes) | AUTH-1 |
 | Node.js | v22.23.5 | Connected | Test passed | none |
 | Python | 3.13, SQLite 3.53 | Connected | Test passed (pipeline) | none |
-| n8n Cloud / API / MCP | Connector sign-in expired | Authentication required | Not tested | AUTH-2 |
+| n8n Cloud / API / MCP | Connector reconnected at account level, but its tools are not loaded in this session (checked 2026-12-09 17:50 UTC) | Configuration required | Not tested | Start a fresh thread so n8n tools load (AUTH-2) |
 | Supabase | No connector or credentials | Configuration required | Not tested | AUTH-3 |
 | PostgreSQL | psql 16.15 client only | Configuration required | Not tested | Depends on AUTH-3 |
 | Vercel | api.vercel.com unreachable, no token | Unsupported from this container | Not tested | AUTH-4 |
